@@ -1,0 +1,19 @@
+body{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-align: center;
+    background-color: aqua;
+}
+h1{
+    color: brown;
+}
+button{
+    padding: 10px 20px;
+    border: none;
+    background-color: crimson;
+    color: cyan;
+    border-radius: 10px;
+    cursor: pointer;
+}
+button:hover{
+    background: darkorchid;
+}
